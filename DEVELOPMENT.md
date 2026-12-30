@@ -21,7 +21,7 @@ security, and contribution rules.
 
 ## Tools and checks
 
-Use Go 1.27.0 (`go.mod`). From the repository root, format changed Go files with
+Use Go 1.27.5 (`go.mod`). From the repository root, format changed Go files with
 `gofmt`, then run the checks used by CI:
 
 ```sh

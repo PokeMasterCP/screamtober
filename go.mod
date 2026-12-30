@@ -1,6 +1,6 @@
 module github.com/pokemastercp/screamtober
 
-go 1.27.0
+go 1.27.5
 
 require (
 	github.com/pressly/goose/v3 v3.28.0
